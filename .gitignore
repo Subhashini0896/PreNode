@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated ledgers (runtime output)
+*.jsonl
+*.jsonl.lock
